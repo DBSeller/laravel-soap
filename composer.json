@@ -40,5 +40,5 @@
     "replace": {
         "artisaninweb/laravel-soap": "self.version"
     },
-    "version": "0.3.0.11"
+    "version": "0.4.0"
 }
